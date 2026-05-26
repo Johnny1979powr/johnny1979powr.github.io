@@ -151,7 +151,7 @@
       border-radius: 12px;
       font-size: 0.75rem;
     }
-    .fullscreen-btn {
+    .live-btn {
       background: linear-gradient(135deg, #0ea5e9, #38bdf8);
       color: #000;
       text-decoration: none;
@@ -163,27 +163,49 @@
       transition: opacity 0.2s;
       align-self: center;
     }
-    .fullscreen-btn:hover { opacity: 0.85; }
+    .live-btn:hover { opacity: 0.85; }
 
-    .iframe-wrapper {
+    /* ── SCREENSHOT WRAPPER ── */
+    .screenshot-wrapper {
       position: relative;
       width: 100%;
-      padding-bottom: 56.25%;
+      overflow: hidden;
       background: #0a0a0f;
     }
-    .iframe-wrapper iframe {
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      border: none;
+    .screenshot-wrapper img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.4s ease;
     }
-    .iframe-overlay {
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      background: linear-gradient(transparent, rgba(10,10,15,0.6));
-      height: 40px;
-      pointer-events: none;
+    .screenshot-wrapper:hover img {
+      transform: scale(1.02);
     }
+    .screenshot-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(10, 10, 15, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .screenshot-wrapper:hover .screenshot-overlay {
+      opacity: 1;
+    }
+    .overlay-btn {
+      background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+      color: #000;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      transition: transform 0.2s;
+    }
+    .overlay-btn:hover { transform: scale(1.05); }
 
     /* ── TECH STACK ── */
     .tech-grid {
@@ -303,14 +325,13 @@
           <span class="feature-tag">5 Volatile Vendors</span>
         </div>
       </div>
-      <a class="fullscreen-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNWE1NzNiYTgtYWE5YS00NzBhLWI2OWUtMDJmOTk5ZTE2OGVlIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">⛶ Full Screen</a>
+      <a class="live-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNWE1NzNiYTgtYWE5YS00NzBhLWI2OWUtMDJmOTk5ZTE2OGVlIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ View Live Dashboard</a>
     </div>
-    <div class="iframe-wrapper">
-      <iframe title="Mt Zion Hospital Risk Dashboard"
-        src="https://app.powerbi.com/view?r=eyJrIjoiNWE1NzNiYTgtYWE5YS00NzBhLWI2OWUtMDJmOTk5ZTE2OGVlIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9"
-        allowfullscreen="true">
-      </iframe>
-      <div class="iframe-overlay"></div>
+    <div class="screenshot-wrapper">
+      <img src="mtzion.png" alt="MT Zion Hospital Risk Dashboard" />
+      <div class="screenshot-overlay">
+        <a class="overlay-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNWE1NzNiYTgtYWE5YS00NzBhLWI2OWUtMDJmOTk5ZTE2OGVlIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ Open Interactive Dashboard</a>
+      </div>
     </div>
   </div>
 
@@ -328,14 +349,13 @@
           <span class="feature-tag">$125M In Transit</span>
         </div>
       </div>
-      <a class="fullscreen-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMmVlMTE0OWYtNzc5Zi00ZDc5LWEyMzYtZWM5NmFjYmMwNWQ3IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">⛶ Full Screen</a>
+      <a class="live-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMmVlMTE0OWYtNzc5Zi00ZDc5LWEyMzYtZWM5NmFjYmMwNWQ3IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ View Live Dashboard</a>
     </div>
-    <div class="iframe-wrapper">
-      <iframe title="Nathan Shields FW Command Center"
-        src="https://app.powerbi.com/view?r=eyJrIjoiMmVlMTE0OWYtNzc5Zi00ZDc5LWEyMzYtZWM5NmFjYmMwNWQ3IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9"
-        allowfullscreen="true">
-      </iframe>
-      <div class="iframe-overlay"></div>
+    <div class="screenshot-wrapper">
+      <img src="nathanshields.png" alt="Nathan Shields FW Command Center" />
+      <div class="screenshot-overlay">
+        <a class="overlay-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMmVlMTE0OWYtNzc5Zi00ZDc5LWEyMzYtZWM5NmFjYmMwNWQ3IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ Open Interactive Dashboard</a>
+      </div>
     </div>
   </div>
 
@@ -353,14 +373,13 @@
           <span class="feature-tag">Multi-Brand</span>
         </div>
       </div>
-      <a class="fullscreen-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMWM3MDkyYTMtOWQyNy00YjZmLTlkYTMtMTc1MGQ3NmE0MWFiIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">⛶ Full Screen</a>
+      <a class="live-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMWM3MDkyYTMtOWQyNy00YjZmLTlkYTMtMTc1MGQ3NmE0MWFiIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ View Live Dashboard</a>
     </div>
-    <div class="iframe-wrapper">
-      <iframe title="W.U.E. Inventory Command Center"
-        src="https://app.powerbi.com/view?r=eyJrIjoiMWM3MDkyYTMtOWQyNy00YjZmLTlkYTMtMTc1MGQ3NmE0MWFiIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9"
-        allowfullscreen="true">
-      </iframe>
-      <div class="iframe-overlay"></div>
+    <div class="screenshot-wrapper">
+      <img src="wue.png" alt="W.U.E. Inventory Command Center" />
+      <div class="screenshot-overlay">
+        <a class="overlay-btn" href="https://app.powerbi.com/view?r=eyJrIjoiMWM3MDkyYTMtOWQyNy00YjZmLTlkYTMtMTc1MGQ3NmE0MWFiIiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ Open Interactive Dashboard</a>
+      </div>
     </div>
   </div>
 
@@ -377,14 +396,13 @@
           <span class="feature-tag">Business Intelligence</span>
         </div>
       </div>
-      <a class="fullscreen-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NjY5NmQtNmRmMy00MjMxLTkxMzEtMTI3YjcwMGFjYjE1IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">⛶ Full Screen</a>
+      <a class="live-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NjY5NmQtNmRmMy00MjMxLTkxMzEtMTI3YjcwMGFjYjE1IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ View Live Dashboard</a>
     </div>
-    <div class="iframe-wrapper">
-      <iframe title="The Williams Way Dashboard"
-        src="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NjY5NmQtNmRmMy00MjMxLTkxMzEtMTI3YjcwMGFjYjE1IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9"
-        allowfullscreen="true">
-      </iframe>
-      <div class="iframe-overlay"></div>
+    <div class="screenshot-wrapper">
+      <img src="williamsway.png" alt="The Williams Way Dashboard" />
+      <div class="screenshot-overlay">
+        <a class="overlay-btn" href="https://app.powerbi.com/view?r=eyJrIjoiNTQ1NjY5NmQtNmRmMy00MjMxLTkxMzEtMTI3YjcwMGFjYjE1IiwidCI6IjQ4M2ZlYmM0LTZkZTUtNDhkNy05NGYwLWIzMTQxZmZiNzcwNSJ9" target="_blank">▶ Open Interactive Dashboard</a>
+      </div>
     </div>
   </div>
 
@@ -439,7 +457,7 @@
 
 <!-- FOOTER -->
 <footer>
-  Built by <span>Jonathan Williams</span> &nbsp;·&nbsp; Power BI Developer &nbsp;·&nbsp; 2025
+  Built by <span>Jonathan Williams</span> &nbsp;·&nbsp; Power BI Developer &nbsp;·&nbsp; 2026
 </footer>
 
 </body>
